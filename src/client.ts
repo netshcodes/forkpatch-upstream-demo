@@ -9,5 +9,5 @@ export async function fetchWithTimeout(url: string, ms: number): Promise<Respons
 }
 
 export function computeBackoff(attempt: number): number {
-  return Math.min(1000 * 2 ** attempt, 30000);
+  return Math.min(1000 * 3 ** attempt, 30000);
 }
