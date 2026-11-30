@@ -1,7 +1,3 @@
-const banner = `
-a simple CLI tool for demonstrating TypeScript features
-`;
-
-export function printBanner() {
-	console.log(banner);
+export function printBanner(): void {
+  console.log("=== ForkPatch Custom CLI v1 ===");
 }
